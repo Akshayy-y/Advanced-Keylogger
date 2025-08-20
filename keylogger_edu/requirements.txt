@@ -1,0 +1,18 @@
+pynput==1.7.6
+requests==2.31.0
+cryptography==41.0.3
+pillow==10.0.0  # For optional screenshot capability
+
+On Target Machine (Virtual Machine):
+bash
+pip install -r requirements.txt
+# Edit config.py with your receiver machine's IP
+python keylogger.py
+On Your Monitoring Machine:
+bash
+pip install -r requirements.txt flask
+# Edit config.py with your actual IP
+python receiver.py
+
+
+pip install pyautogui pillow opencv-python numpy cryptography pywin32 python-xlib pyobjc-framework-Quartz flask flask-socketio
