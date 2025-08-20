@@ -83,38 +83,6 @@ pip install pywin32
 sudo apt-get install python3-tk python3-dev scrot
 pip install python-xlib
 
-# macOS:
-brew install scrot
-pip install pyobjc-framework-Quartz
-📁 Project Structure
-text
-educational-cybersecurity-toolkit/
-│
-├── keylogger_edu/                 # Keylogger module
-│   ├── keylogger.py              # Main keylogger application
-│   ├── receiver.py               # Data receiver server
-│   ├── config.py                 # Configuration settings
-│   └── generate_key.py           # Encryption key generator
-│
-├── remote_desktop/               # Remote desktop module
-│   ├── server.py                 # RDP server implementation
-│   ├── client.py                 # RDP client application
-│   ├── web_client.py             # Web-based client
-│   └── config.py                 # RDP configuration
-│
-├── docs/                         # Documentation
-│   ├── SETUP.md                  # Detailed setup guide
-│   ├── ETHICS.md                 # Ethical guidelines
-│   └── TROUBLESHOOTING.md        # Common issues and solutions
-│
-├── examples/                     # Usage examples
-│   ├── basic_keylogger.py        # Simple keylogger example
-│   ├── encrypted_comms.py        # Encryption demonstration
-│   └── network_test.py           # Network connectivity test
-│
-├── requirements.txt              # Python dependencies
-├── LICENSE                       # MIT License
-└── README.md                     # This file
 🎯 Quick Start Guide
 1. Keylogger Setup
 On Monitoring Machine (Receiver):
