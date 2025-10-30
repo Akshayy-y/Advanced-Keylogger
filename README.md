@@ -61,8 +61,8 @@ pip package manager
 Quick Setup
 bash
 # Clone the repository
-git clone https://github.com/yourusername/educational-cybersecurity-toolkit.git
-cd educational-cybersecurity-toolkit
+git clone https://github.com/Akshayy-y/Advanced-Keylogger
+cd Advanced-Keylogger
 
 # Install dependencies
 pip install -r requirements.txt
